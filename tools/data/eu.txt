@@ -1,0 +1,358 @@
+@ United Kingdom|Europe
+TCS London Marathon|London|4|53000|M|265
+Brighton Marathon|Brighton|4|8000|A|270
+Manchester Marathon|Manchester|4|10500|A|265
+Edinburgh Marathon|Edinburgh|5|7500|A|270
+Loch Ness Marathon|Inverness|9|2500||270
+Kielder Marathon|Kielder, Northumberland|10|1500||280
+Yorkshire Marathon|York|10|5500|A|265
+Chester Marathon|Chester|10|3500||270
+Liverpool Rock 'n' Roll Marathon|Liverpool|5|3500||270
+Cardiff Marathon|Cardiff|10|1500||270
+Swansea Marathon|Swansea|6|800||275
+Snowdonia Marathon|Llanberis|10|1300||330
+Belfast City Marathon|Belfast|5|3500||275
+Dublin Marathon|Dublin|10|20000|A|270
+Bath Marathon|Bath|3|300||270
+Oxford Marathon|Oxford|10|1200||275
+Cambridge Marathon|Cambridge|10|600||275
+Milton Keynes Marathon|Milton Keynes|5|1100||270
+Rotherham Marathon|Rotherham|10|400||275
+Sheffield Marathon|Sheffield|10|500||285
+Leeds Marathon|Leeds|5|1200||275
+Newcastle Marathon|Newcastle upon Tyne|10|500||275
+Bournemouth Marathon|Bournemouth|10|1200||270
+Southampton Marathon|Southampton|10|500||275
+Portsmouth Marathon|Portsmouth|10|600||275
+Exeter Marathon|Exeter|10|400||280
+Plymouth Marathon|Plymouth|5|500||275
+Cornwall Marathon|Truro|10|500||285
+Isle of Wight Marathon|Newport, Isle of Wight|10|500||290
+Jersey Marathon|Saint Helier|5|600||280
+Guernsey Marathon|Saint Peter Port|5|250||290
+Isle of Man Marathon|Douglas, Isle of Man|8|450||280
+Nottingham Marathon|Nottingham|9|900||275
+Leicester Marathon|Leicester|10|800||275
+Birmingham Marathon|Birmingham|10|1100||275
+Coventry Marathon|Coventry|5|300||280
+Norwich Marathon|Norwich|10|500||275
+Ipswich Marathon|Ipswich|3|300||275
+Chelmsford Marathon|Chelmsford|10|400||275
+Maidenhead Marathon|Maidenhead|5|300||275
+Reading Marathon|Reading|4|400||275
+Windsor Marathon|Windsor|10|600||270
+Thames Meander Marathon|Kingston upon Thames|1|300||280
+Richmond Park Marathon|Richmond, London|10|250||290
+Dorset Marathon|Dorchester|10|300||285
+Glasgow Marathon|Glasgow|9|1100||270
+Aberdeen Marathon|Aberdeen|8|800||275
+Stirling Marathon|Stirling|4|600||270
+Dundee Marathon|Dundee|5|300||280
+Fort William Marathon|Fort William|5|200||285
+Inverness Marathon|Inverness|9|600||275
+Lochaber Marathon|Fort William|5|300||285
+Perth Marathon|Perth, Scotland|9|300||280
+@ Ireland|Europe
+Cork City Marathon|Cork|6|4500||270
+Limerick Marathon|Limerick|5|1800||270
+Galway Marathon|Galway|10|600||285
+Waterford Marathon|Waterford|10|400||285
+Connemara Marathon|Clifden|4|1300||290
+Kilkenny Marathon|Kilkenny|9|250||280
+Sligo Marathon|Sligo|9|300||285
+Dingle Marathon|Dingle|6|250||300
+Donegal Marathon|Letterkenny|10|250||285
+@ France|Europe
+Schneider Electric Marathon de Paris|Paris|4|52000|A|255
+Marathon du Medoc|Pauillac|9|8500||330
+Marathon de Nice-Cannes|Nice|11|10000||260
+Marathon de Lyon|Lyon|10|5500||255
+Marathon de La Rochelle|La Rochelle|11|9000||250
+Marathon de Toulouse|Toulouse|10|5500||250
+Marathon de Bordeaux Metropole|Bordeaux|4|5500||255
+Marathon de Nantes|Nantes|4|6500||250
+Marathon de Montpellier|Montpellier|11|4500||250
+Marathon de Marseille|Marseille|10|4000||255
+Marathon de Strasbourg|Strasbourg|10|6500||250
+Marathon de Lille|Lille|10|3000||255
+Marathon de Rennes|Rennes|10|2500||255
+Marathon de Rouen|Rouen|4|2500||250
+Marathon de Reims|Reims|10|2500||255
+Marathon de Dijon|Dijon|5|1500||260
+Marathon de Grenoble|Grenoble|10|1500||260
+Marathon d'Annecy|Annecy|5|2800||260
+Marathon de Metz|Metz|10|2500||250
+Marathon de la Baie du Mont-Saint-Michel|Avranches|10|2000||255
+Marathon du Mont-Blanc|Chamonix|6|2300||330
+Marathon de Vannes|Vannes|4|800||255
+Marathon de Cannes|Cannes|11|1500||255
+Marathon de Tours|Tours|5|1000||260
+Marathon de Limoges|Limoges|10|600||265
+Marathon de Caen|Caen|10|900||260
+Marathon de Brest|Brest|10|500||260
+Marathon de Paris Versailles|Versailles|10|700||260
+Marathon d'Albi|Albi|10|600||265
+Marathon de Pau|Pau|10|700||260
+Marathon de Perpignan|Perpignan|11|900||265
+Marathon de l'Ile de Re|Saint-Martin-de-Re|11|1200||260
+@ Germany|Europe
+BMW Berlin Marathon|Berlin|9|48000|M|250
+Frankfurt Marathon|Frankfurt|10|12000|A|248
+Hamburg Marathon|Hamburg|4|13500|A|250
+Cologne Marathon|Cologne|10|8500|A|255
+Munich Marathon|Munich|10|6500|A|250
+Dusseldorf Marathon|Dusseldorf|4|6500||252
+Hannover Marathon|Hanover|4|5500||250
+Leipzig Marathon|Leipzig|4|3500||255
+Dresden Marathon|Dresden|10|2800||255
+Stuttgart Marathon|Stuttgart|9|4000||255
+Nuremberg Marathon|Nuremberg|9|2500||250
+Bremen Marathon|Bremen|9|1500||250
+Rennsteiglauf Marathon|Eisenach|5|3500||330
+Mainz Marathon|Mainz|5|3000||255
+Bonn Marathon|Bonn|4|1900||255
+Essen Marathon|Essen|10|900||255
+Muenster Marathon|Munster|9|1200||250
+Karlsruhe Marathon|Karlsruhe|9|1400||250
+Freiburg Marathon|Freiburg im Breisgau|3|1700||250
+Heidelberg Marathon|Heidelberg|9|1000||255
+Rhein-Ruhr Marathon|Duisburg|5|600||255
+Koblenz Marathon|Koblenz|9|800||255
+Luebeck Marathon|Lubeck|9|700||255
+Kiel Marathon|Kiel|9|700||255
+Rostock Marathon|Rostock|9|700||255
+Magdeburg Marathon|Magdeburg|10|1200||255
+Erfurt Marathon|Erfurt|4|600||255
+Jena Marathon|Jena|9|500||255
+Regensburg Marathon|Regensburg|10|1200||255
+Augsburg Marathon|Augsburg|10|800||255
+Ulm Marathon|Ulm|9|500||255
+Wurzburg Marathon|Wurzburg|9|500||255
+Braunschweig Marathon|Braunschweig|9|500||255
+Potsdam Marathon|Potsdam|9|400||255
+Bielefeld Marathon|Bielefeld|9|400||255
+Saarbruecken Marathon|Saarbrucken|10|500||255
+Kassel Marathon|Kassel|9|500||255
+Marathon Hamm|Hamm|9|300||255
+@ Netherlands|Europe
+TCS Amsterdam Marathon|Amsterdam|10|15000|A|250
+NN Rotterdam Marathon|Rotterdam|4|13000|A|250
+Eindhoven Marathon|Eindhoven|10|7500|A|245
+Utrecht Marathon|Utrecht|5|1500||255
+Enschede Marathon|Enschede|10|1200||255
+Groningen Marathon|Groningen|10|800||255
+Maastricht Marathon|Maastricht|10|1200||255
+Texel Marathon|Den Burg|4|700||260
+Leiden Marathon|Leiden|5|700||255
+Zwolle Marathon|Zwolle|9|500||255
+Haarlem Marathon|Haarlem|5|500||255
+Hague Marathon|The Hague|5|700||255
+Beachrun Marathon|Zandvoort|9|600||260
+@ Belgium|Europe
+Brussels Marathon|Brussels|10|5500||255
+Antwerp Marathon|Antwerp|4|4000||250
+Ghent Marathon|Ghent|10|1500||255
+Bruges Marathon|Bruges|4|700||255
+Liege Marathon|Liege|10|700||255
+Knokke-Heist Marathon|Knokke-Heist|11|600||260
+@ Luxembourg|Europe
+ING Night Marathon Luxembourg|Luxembourg|5|3500||265
+@ Switzerland|Europe
+Zurich Marathon|Zurich|4|7500||255
+Geneva Marathon|Geneva|5|5500||255
+Lausanne Marathon|Lausanne|10|4500||255
+Lucerne Marathon|Lucerne|10|2500||260
+Basel Marathon|Basel|10|1500||260
+Bern Marathon|Bern|5|800||260
+Jungfrau Marathon|Interlaken|9|4000||330
+Lugano Marathon|Lugano|4|700||260
+St. Moritz Marathon|St. Moritz|7|800||330
+Engadin Marathon|Samedan|7|700||330
+@ Austria|Europe
+Vienna City Marathon|Vienna|4|36000|A|255
+Salzburg Marathon|Salzburg|10|3500||255
+Graz Marathon|Graz|10|2000||255
+Linz Marathon|Linz|4|1800||255
+Innsbruck Marathon|Innsbruck|9|1000||260
+Klagenfurt Marathon|Klagenfurt|10|800||260
+Wachau Marathon|Krems|4|1300||255
+@ Italy|Europe
+Rome Marathon|Rome|3|17000|A|270
+Milan Marathon|Milan|4|10000||255
+Florence Marathon|Florence|11|8000|A|265
+Venice Marathon|Venice|10|8000|A|265
+Turin Marathon|Turin|10|3500||260
+Bologna Marathon|Bologna|3|3500||260
+Naples Marathon|Naples|3|1500||275
+Padua Marathon|Padua|4|1200||260
+Verona Marathon|Verona|11|2000||260
+Genoa Marathon|Genoa|3|600||270
+Palermo Marathon|Palermo|3|1000||280
+Treviso Marathon|Treviso|3|1500||260
+Reggio Emilia Marathon|Reggio Emilia|3|1500||260
+Ravenna Marathon|Ravenna|11|1000||260
+Carpi Marathon|Carpi|10|3500||255
+Pisa Marathon|Pisa|12|1500||260
+Lake Garda Marathon|Riva del Garda|11|900||265
+Cremona Marathon|Cremona|11|1000||260
+Trieste Marathon|Trieste|5|600||265
+Cagliari Marathon|Cagliari|3|800||275
+Rimini Marathon|Rimini|4|600||265
+Parma Marathon|Parma|3|1000||260
+Reggio Calabria Marathon|Reggio Calabria|4|300||285
+Bari Marathon|Bari|5|400||285
+Modena Marathon|Modena|11|800||260
+@ Spain|Europe
+Zurich Maraton de Barcelona|Barcelona|3|18000|A|255
+Zurich Maraton de Sevilla|Seville|2|12000|A|245
+Valencia Marathon Trinidad Alfonso|Valencia|12|28000|A|245
+Madrid Marathon Rock 'n' Roll|Madrid|4|14000|A|255
+Malaga Marathon|Malaga|12|7000||260
+San Sebastian Marathon|San Sebastian|11|6000||255
+Bilbao Marathon|Bilbao|10|4500||255
+Zaragoza Marathon|Zaragoza|3|3000||260
+Palma Marathon|Palma de Mallorca|10|3500||270
+Gran Canaria Marathon|Las Palmas|1|1300||285
+Tenerife Marathon|Santa Cruz de Tenerife|3|600||290
+Castellon Marathon|Castellon de la Plana|12|1200||250
+Alicante Marathon|Alicante|10|1000||260
+Valladolid Marathon|Valladolid|10|1200||255
+Vitoria-Gasteiz Marathon|Vitoria-Gasteiz|10|800||255
+Pamplona Marathon|Pamplona|11|700||260
+Santander Marathon|Santander|10|900||255
+Murcia Marathon|Murcia|11|800||260
+Cordoba Marathon|Cordoba|11|800||265
+Granada Marathon|Granada|11|700||265
+Lanzarote Marathon|Arrecife|12|600||290
+Ibiza Marathon|Ibiza|4|500||290
+Vigo Marathon|Vigo|10|500||260
+Gijon Marathon|Gijon|10|600||260
+@ Portugal|Europe
+EDP Lisbon Marathon|Lisbon|10|16000||265
+Porto Marathon|Porto|11|5500||265
+Madeira Island Marathon|Funchal|12|1100||285
+Algarve Marathon|Faro|11|1200||270
+Braga Marathon|Braga|11|600||270
+Coimbra Marathon|Coimbra|5|500||270
+Cascais Marathon|Cascais|10|900||270
+@ Greece|Europe
+Athens Authentic Marathon|Athens|11|18000|A|285
+Thessaloniki Marathon|Thessaloniki|10|2200||285
+Rhodes Marathon|Rhodes|11|600||295
+Crete Marathon|Heraklion|11|600||295
+Corfu Marathon|Corfu|10|500||290
+Patras Marathon|Patras|4|700||285
+Santorini Experience Marathon|Fira|10|500||300
+@ Cyprus|Europe
+Cyprus Marathon|Nicosia|3|700||290
+Limassol Marathon|Limassol|11|1500||285
+Paphos Marathon|Paphos|10|400||290
+@ Malta|Europe
+Malta Marathon|Valletta|2|1000||285
+@ Denmark|Europe
+Copenhagen Marathon|Copenhagen|5|8000||250
+Aarhus Marathon|Aarhus|10|900||255
+Odense Marathon|Odense|10|600||255
+Aalborg Marathon|Aalborg|9|400||255
+@ Sweden|Europe
+Stockholm Marathon|Stockholm|6|15000||255
+Gothenburg Marathon|Gothenburg|5|2500||255
+Malmo Marathon|Malmo|4|1500||255
+Uppsala Marathon|Uppsala|9|500||255
+Lidingoloppet Marathon|Lidingo|9|400||260
+@ Norway|Europe
+Oslo Marathon|Oslo|9|5500||255
+Bergen City Marathon|Bergen|5|1500||265
+Trondheim Marathon|Trondheim|9|900||260
+Midnight Sun Marathon|Tromso|6|1200||285
+Stavanger Marathon|Stavanger|10|700||260
+Lofoten Marathon|Svolvaer|6|500||300
+@ Finland|Europe
+Helsinki City Marathon|Helsinki|8|2000||255
+Tampere Marathon|Tampere|8|1000||255
+Turku Marathon|Turku|8|600||255
+Oulu Marathon|Oulu|9|400||260
+Rovaniemi Marathon|Rovaniemi|6|500||275
+@ Iceland|Europe
+Reykjavik Marathon|Reykjavik|8|1600||275
+@ Estonia|Europe
+Tallinn Marathon|Tallinn|9|3500||255
+Tartu Marathon|Tartu|9|700||255
+@ Latvia|Europe
+Riga Marathon|Riga|5|3500||260
+@ Lithuania|Europe
+Vilnius Marathon|Vilnius|9|2500||260
+Kaunas Marathon|Kaunas|10|1300||260
+@ Poland|Europe
+Warsaw Marathon|Warsaw|9|5500||250
+Krakow Marathon|Krakow|4|3500||255
+Wroclaw Marathon|Wroclaw|9|5500||250
+Poznan Marathon|Poznan|10|5500||250
+Gdansk Marathon|Gdansk|5|1800||255
+Lodz Marathon|Lodz|4|1500||255
+Katowice Marathon|Katowice|10|1000||255
+Szczecin Marathon|Szczecin|4|700||255
+Torun Marathon|Torun|10|700||255
+Lublin Marathon|Lublin|10|500||255
+Bydgoszcz Marathon|Bydgoszcz|4|500||255
+@ Czechia|Europe
+Prague Marathon|Prague|5|11000|A|255
+Brno Marathon|Brno|10|900||260
+Ostrava Marathon|Ostrava|10|700||260
+Olomouc Marathon|Olomouc|5|500||260
+Karlovy Vary Marathon|Karlovy Vary|9|500||265
+Pilsen Marathon|Plzen|10|400||260
+@ Slovakia|Europe
+Bratislava Marathon|Bratislava|10|1200||260
+Kosice Peace Marathon|Kosice|10|900||250
+@ Hungary|Europe
+Budapest Marathon|Budapest|10|6500||265
+Debrecen Marathon|Debrecen|10|500||270
+@ Slovenia|Europe
+Ljubljana Marathon|Ljubljana|10|3000||260
+@ Croatia|Europe
+Zagreb Marathon|Zagreb|10|1500||265
+Split Marathon|Split|3|700||280
+Dubrovnik Marathon|Dubrovnik|10|500||290
+@ Serbia|Europe
+Belgrade Marathon|Belgrade|4|3500||265
+Novi Sad Marathon|Novi Sad|9|1200||265
+@ Bosnia and Herzegovina|Europe
+Sarajevo Marathon|Sarajevo|9|500||280
+@ Montenegro|Europe
+Podgorica Marathon|Podgorica|4|300||290
+@ North Macedonia|Europe
+Skopje Marathon|Skopje|5|600||290
+@ Albania|Europe
+Tirana Marathon|Tirana|10|700||290
+@ Bulgaria|Europe
+Sofia Marathon|Sofia|4|1000||270
+Varna Marathon|Varna|9|400||280
+@ Romania|Europe
+Bucharest Marathon|Bucharest|10|2500||275
+Cluj-Napoca Marathon|Cluj-Napoca|6|800||275
+Sibiu Marathon|Sibiu|5|800||275
+Brasov Marathon|Brasov|5|500||280
+@ Moldova|Europe
+Chisinau Marathon|Chisinau|10|500||285
+@ Ukraine|Europe
+Kyiv Marathon|Kyiv|10|3500||270
+@ Turkey|Europe
+Istanbul Marathon|Istanbul|11|12000||285
+Izmir Marathon|Izmir|4|1500||285
+Eker I Run Istanbul Marathon|Istanbul|11|1500||285
+Antalya Marathon|Antalya|12|700||300
+Ankara Marathon|Ankara|10|600||290
+Bodrum Marathon|Bodrum|4|500||300
+@ Georgia|Europe
+Tbilisi Marathon|Tbilisi|10|600||290
+@ Armenia|Europe
+Yerevan Marathon|Yerevan|10|700||290
+@ Russia|Europe
+Moscow Marathon|Moscow|9|3500||270
+Saint Petersburg White Nights Marathon|Saint Petersburg|7|2000||270
+Kazan Marathon|Kazan|9|1500||270
+@ Belarus|Europe
+Minsk Marathon|Minsk|9|600||270
+@ Faroe Islands|Europe
+Torshavn Marathon|Torshavn|8|200||290

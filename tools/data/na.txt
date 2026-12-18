@@ -1,0 +1,243 @@
+@ United States|North America
+Boston Marathon|Boston, Massachusetts|4|26500|M|235
+TCS New York City Marathon|New York City, New York|11|51000|M|285
+Bank of America Chicago Marathon|Chicago, Illinois|10|48000|M|270
+Los Angeles Marathon|Los Angeles, California|3|18000|A|295
+Marine Corps Marathon|Arlington, Virginia|10|19000|A|285
+Philadelphia Marathon|Philadelphia, Pennsylvania|11|9500|A|270
+Houston Marathon|Houston, Texas|1|7500|A|265
+Honolulu Marathon|Honolulu, Hawaii|12|22000|A|330
+Twin Cities Marathon|Minneapolis, Minnesota|10|7000|A|262
+California International Marathon|Sacramento, California|12|7000|A|250
+Grandma's Marathon|Duluth, Minnesota|6|6500|A|260
+Big Sur International Marathon|Carmel-by-the-Sea, California|4|3500|A|290
+Boulder Backroads Marathon|Boulder, Colorado|10|600||280
+Austin Marathon|Austin, Texas|2|5500|A|275
+Dallas Marathon|Dallas, Texas|12|4500||278
+Rock 'n' Roll San Antonio Marathon|San Antonio, Texas|11|2500||285
+Rock 'n' Roll Las Vegas Marathon|Las Vegas, Nevada|11|4500||290
+Rock 'n' Roll Arizona Marathon|Tempe, Arizona|1|3000||280
+Rock 'n' Roll San Diego Marathon|San Diego, California|6|3500||285
+Rock 'n' Roll Nashville Marathon|Nashville, Tennessee|4|4000||290
+Rock 'n' Roll Philadelphia Marathon|Philadelphia, Pennsylvania|9|1500||285
+Rock 'n' Roll Seattle Marathon|Seattle, Washington|6|2500||285
+Seattle Marathon|Seattle, Washington|11|2200||270
+Portland Marathon|Portland, Oregon|10|3500||285
+Eugene Marathon|Eugene, Oregon|4|2300|A|265
+Oakland Running Festival Marathon|Oakland, California|3|1700||275
+San Francisco Marathon|San Francisco, California|7|3500||280
+Napa Valley Marathon|Calistoga, California|3|2000||255
+Santa Barbara International Marathon|Santa Barbara, California|11|900||275
+Pasadena Marathon|Pasadena, California|2|1200||280
+Surf City Marathon|Huntington Beach, California|2|2400||270
+Long Beach Marathon|Long Beach, California|10|2200||280
+Mountains 2 Beach Marathon|Ventura, California|5|1600||255
+Santa Rosa Marathon|Santa Rosa, California|8|900||275
+Fort Lauderdale A1A Marathon|Fort Lauderdale, Florida|2|1800||280
+Miami Marathon|Miami, Florida|1|3500|A|285
+Space Coast Marathon|Cocoa Beach, Florida|12|700||265
+Tampa Bay Marathon|Tampa, Florida|2|600||280
+Disney World Marathon|Orlando, Florida|1|11000||305
+Jacksonville Marathon|Jacksonville, Florida|1|800||270
+Gasparilla Distance Classic Marathon|Tampa, Florida|2|700||275
+Atlanta Marathon|Atlanta, Georgia|3|1100||290
+Savannah Rock 'n' Roll Marathon|Savannah, Georgia|11|1500||285
+Charleston Marathon|Charleston, South Carolina|1|900||275
+Myrtle Beach Marathon|Myrtle Beach, South Carolina|2|1000||275
+Outer Banks Marathon|Kitty Hawk, North Carolina|11|1000||270
+Raleigh City of Oaks Marathon|Raleigh, North Carolina|11|1200||275
+Charlotte Marathon|Charlotte, North Carolina|11|1800||280
+Richmond Marathon|Richmond, Virginia|11|5000|A|265
+Shamrock Marathon|Virginia Beach, Virginia|3|2300||270
+Baltimore Marathon|Baltimore, Maryland|10|2500||275
+Annapolis Marathon|Annapolis, Maryland|3|500||285
+Delaware Marathon|Wilmington, Delaware|5|700||275
+Atlantic City Marathon|Atlantic City, New Jersey|10|1300||280
+Jersey Shore Marathon|Long Branch, New Jersey|5|900||270
+Hartford Marathon|Hartford, Connecticut|10|1400||275
+Newport Marathon|Newport, Rhode Island|10|900||270
+Cape Cod Marathon|Falmouth, Massachusetts|10|900||280
+Cox Providence Marathon|Providence, Rhode Island|5|1300||270
+Vermont City Marathon|Burlington, Vermont|5|1600||270
+Mount Desert Island Marathon|Bar Harbor, Maine|10|900||265
+Maine Marathon|Portland, Maine|10|800||270
+Kingdom Marathon|Burke, Vermont|10|300||275
+Marathon of the Rockies|Denver, Colorado|8|900||285
+Colfax Marathon|Denver, Colorado|5|1500||285
+Revel Mt. Charleston Marathon|Las Vegas, Nevada|10|800||245
+Revel Big Cottonwood Marathon|Salt Lake City, Utah|9|900||250
+Salt Lake City Marathon|Salt Lake City, Utah|4|1000||270
+St. George Marathon|St. George, Utah|10|5800|A|255
+Utah Valley Marathon|Provo, Utah|6|2000||265
+Park City Marathon|Park City, Utah|8|500||285
+Phoenix Marathon|Phoenix, Arizona|2|1200||265
+Tucson Marathon|Tucson, Arizona|12|1500||260
+Flagstaff Marathon|Flagstaff, Arizona|10|500||285
+Albuquerque Marathon|Albuquerque, New Mexico|10|800||285
+Santa Fe Marathon|Santa Fe, New Mexico|8|400||300
+El Paso Marathon|El Paso, Texas|2|500||285
+Cowtown Marathon|Fort Worth, Texas|2|3500||270
+Cap Texas Marathon|Austin, Texas|5|3500||285
+Lubbock Marathon|Lubbock, Texas|12|400||290
+Oklahoma City Memorial Marathon|Oklahoma City, Oklahoma|4|3000|A|280
+Tulsa Run Marathon|Tulsa, Oklahoma|11|700||280
+Little Rock Marathon|Little Rock, Arkansas|3|2800||290
+New Orleans Marathon|New Orleans, Louisiana|2|1800||285
+Mardi Gras Marathon|Baton Rouge, Louisiana|2|600||285
+Mississippi Gulf Coast Marathon|Gulfport, Mississippi|12|500||280
+Mercedes Marathon|Birmingham, Alabama|2|1300||270
+Huntsville Marathon|Huntsville, Alabama|12|700||275
+Memphis St. Jude Marathon|Memphis, Tennessee|12|3000||290
+Country Music Marathon|Nashville, Tennessee|4|4500||290
+Knoxville Marathon|Knoxville, Tennessee|3|1100||280
+Chattanooga Marathon|Chattanooga, Tennessee|3|1100||280
+Kentucky Derby Festival Marathon|Louisville, Kentucky|4|1500||270
+Cincinnati Flying Pig Marathon|Cincinnati, Ohio|5|3500||275
+Columbus Marathon|Columbus, Ohio|10|4500||270
+Cleveland Marathon|Cleveland, Ohio|5|2000||280
+Akron Marathon|Akron, Ohio|9|1600||270
+Air Force Marathon|Dayton, Ohio|9|2000||275
+Indianapolis Monumental Marathon|Indianapolis, Indiana|11|3500|A|265
+Detroit Free Press Marathon|Detroit, Michigan|10|3500||270
+Grand Rapids Marathon|Grand Rapids, Michigan|10|2500||265
+Kalamazoo Marathon|Kalamazoo, Michigan|10|600||270
+Mackinac Island Marathon|Mackinac Island, Michigan|10|300||270
+Milwaukee Lakefront Marathon|Milwaukee, Wisconsin|10|2200||265
+Madison Marathon|Madison, Wisconsin|11|900||270
+Lake Geneva Marathon|Lake Geneva, Wisconsin|10|600||275
+Green Bay Marathon|Green Bay, Wisconsin|5|700||275
+Fox Cities Marathon|Appleton, Wisconsin|9|900||265
+Des Moines Marathon|Des Moines, Iowa|10|1000||275
+Omaha Marathon|Omaha, Nebraska|9|1000||270
+Lincoln Marathon|Lincoln, Nebraska|5|2200||265
+Kansas City Marathon|Kansas City, Missouri|10|3500||280
+St. Louis Marathon|St. Louis, Missouri|4|2000||275
+Missouri Cowboy Marathon|Columbia, Missouri|10|300||275
+Fargo Marathon|Fargo, North Dakota|5|1800||260
+Sioux Falls Marathon|Sioux Falls, South Dakota|5|500||280
+Deadwood Mickelson Trail Marathon|Deadwood, South Dakota|9|700||275
+Bozeman Marathon|Bozeman, Montana|6|400||270
+Missoula Marathon|Missoula, Montana|7|1100||265
+Boise Rock 'n' Roll Marathon|Boise, Idaho|5|1000||270
+Famous Idaho Potato Marathon|Boise, Idaho|9|900||280
+Royal Victoria Marathon|Victoria, British Columbia|10|1900||265
+Light at the End of the Tunnel Marathon|North Bend, Washington|6|300||270
+Tacoma City Marathon|Tacoma, Washington|5|600||280
+Anchorage Mayor's Midnight Sun Marathon|Anchorage, Alaska|6|800||290
+Kauai Marathon|Lihue, Hawaii|9|1100||320
+Maui Oceanfront Marathon|Lahaina, Hawaii|1|700||320
+Big Island International Marathon|Hilo, Hawaii|6|300||320
+Lake Tahoe Marathon|South Lake Tahoe, California|10|400||300
+Avenue of the Giants Marathon|Weott, California|5|700||265
+Redding Marathon|Redding, California|3|700||270
+Lost Dutchman Marathon|Apache Junction, Arizona|2|800||275
+Peoria Marathon|Peoria, Illinois|4|400||280
+Illinois Marathon|Champaign, Illinois|4|2500||265
+Springfield Marathon|Springfield, Illinois|4|350||280
+Pittsburgh Marathon|Pittsburgh, Pennsylvania|5|3500||275
+Harrisburg Marathon|Harrisburg, Pennsylvania|11|700||275
+Lehigh Valley Marathon|Allentown, Pennsylvania|9|800||270
+Erie Marathon|Erie, Pennsylvania|10|400||270
+Buffalo Marathon|Buffalo, New York|5|2500||270
+Rochester Marathon|Rochester, New York|9|1200||270
+Syracuse Marathon|Syracuse, New York|10|1100||270
+Wineglass Marathon|Corning, New York|10|2200||250
+Long Island Marathon|Uniondale, New York|5|2500||275
+Mohawk Hudson River Marathon|Albany, New York|10|800||265
+Adirondack Marathon|Schroon Lake, New York|10|400||280
+Brooklyn Marathon|Brooklyn, New York|11|2000||290
+Clarence DeMar Marathon|Keene, New Hampshire|9|300||275
+Leadville Trail Marathon|Leadville, Colorado|7|700||390
+Pikes Peak Marathon|Manitou Springs, Colorado|9|750||420
+Mt. Washington Marathon|North Conway, New Hampshire|9|200||360
+Tahoe Rim Marathon|Incline Village, Nevada|7|200||390
+Ocean Drive Marathon|Cape May, New Jersey|3|300||285
+Pocono Marathon|Stroudsburg, Pennsylvania|4|500||270
+Duke City Marathon|Albuquerque, New Mexico|11|400||290
+Santa Clarita Marathon|Santa Clarita, California|11|800||285
+Newport Beach Marathon|Newport Beach, California|4|600||275
+Carlsbad Marathon|Carlsbad, California|1|2000||270
+Bakersfield Marathon|Bakersfield, California|3|300||285
+Monterey Bay Marathon|Monterey, California|11|1100||270
+Silicon Valley Marathon|San Jose, California|10|1700||275
+Moab Marathon|Moab, Utah|3|250||290
+Zion Marathon|Springdale, Utah|3|400||275
+Bryce Canyon Marathon|Tropic, Utah|6|300||295
+Canyonlands Marathon|Moab, Utah|10|400||280
+Baton Rouge Louisiana Marathon|Baton Rouge, Louisiana|1|900||275
+Oak Island Marathon|Oak Island, North Carolina|2|300||275
+Wilmington Marathon|Wilmington, North Carolina|3|600||275
+Greenville Marathon|Greenville, South Carolina|11|700||275
+Columbia Marathon|Columbia, South Carolina|2|500||275
+Hampton Roads Marathon|Norfolk, Virginia|9|900||270
+Shenandoah Valley Marathon|Harrisonburg, Virginia|5|300||280
+Charlottesville Marathon|Charlottesville, Virginia|11|1100||270
+Pennsylvania Grand Canyon Marathon|Wellsboro, Pennsylvania|4|150||290
+Toledo Glass City Marathon|Toledo, Ohio|4|1600||270
+Dayton Marathon|Dayton, Ohio|11|500||270
+Marshall University Marathon|Huntington, West Virginia|11|1200||275
+Charleston West Virginia Marathon|Charleston, West Virginia|11|300||280
+Rapid City Marathon|Rapid City, South Dakota|9|250||285
+Casper Marathon|Casper, Wyoming|9|250||285
+Wyoming Marathon|Laramie, Wyoming|9|200||290
+Juneau Marathon|Juneau, Alaska|9|150||300
+Manchester City Marathon|Manchester, New Hampshire|11|600||275
+Equinox Marathon|Fairbanks, Alaska|9|250||330
+@ Canada|North America
+Toronto Waterfront Marathon|Toronto, Ontario|10|9000|A|265
+Ottawa Marathon|Ottawa, Ontario|5|6500|A|265
+Montreal Marathon|Montreal, Quebec|9|4500||270
+Vancouver Marathon|Vancouver, British Columbia|5|3500|A|270
+Calgary Marathon|Calgary, Alberta|5|2500||270
+Edmonton Marathon|Edmonton, Alberta|8|1800||270
+Victoria Marathon|Victoria, British Columbia|10|1900||265
+Banff Marathon|Banff, Alberta|6|500||290
+Manitoba Marathon|Winnipeg, Manitoba|6|1700||270
+Saskatchewan Marathon|Saskatoon, Saskatchewan|6|400||275
+Regina Marathon|Regina, Saskatchewan|6|300||275
+Halifax Blue Nose Marathon|Halifax, Nova Scotia|5|1700||270
+Prince Edward Island Marathon|Charlottetown, Prince Edward Island|10|400||280
+Fredericton Marathon|Fredericton, New Brunswick|9|300||275
+Quebec City Marathon|Quebec City, Quebec|8|600||270
+Niagara Falls International Marathon|Niagara Falls, Ontario|10|800||270
+Mississauga Marathon|Mississauga, Ontario|5|1300||270
+Hamilton Around the Bay Marathon|Hamilton, Ontario|3|900||270
+Kelowna Marathon|Kelowna, British Columbia|10|600||275
+Okanagan Marathon|Kelowna, British Columbia|10|500||280
+Whistler Marathon|Whistler, British Columbia|10|400||280
+Yukon Midnight Sun Marathon|Whitehorse, Yukon|6|120||300
+Okanagan Falls Marathon|Penticton, British Columbia|9|300||280
+St. John's Marathon|St. John's, Newfoundland and Labrador|8|300||290
+Sudbury Marathon|Greater Sudbury, Ontario|9|300||280
+Thunder Bay Marathon|Thunder Bay, Ontario|9|250||280
+@ Mexico|North America
+Mexico City Marathon|Mexico City|8|20000|A|320
+Guadalajara Marathon|Guadalajara, Jalisco|2|3500||310
+Monterrey Marathon|Monterrey, Nuevo Leon|2|2800||300
+Puebla Marathon|Puebla|10|2000||310
+Merida Marathon|Merida, Yucatan|1|1500||320
+Oaxaca Marathon|Oaxaca|11|900||320
+Cancun Marathon|Cancun, Quintana Roo|12|700||330
+Tijuana Marathon|Tijuana, Baja California|8|600||310
+Leon Marathon|Leon, Guanajuato|2|900||310
+San Miguel de Allende Marathon|San Miguel de Allende, Guanajuato|2|500||320
+@ Costa Rica|North America
+San Jose Costa Rica Marathon|San Jose|11|1000||330
+@ Panama|North America
+Panama City Marathon|Panama City|1|1800||320
+@ Dominican Republic|North America
+Santo Domingo Marathon|Santo Domingo|2|800||330
+@ Puerto Rico|North America
+San Juan Marathon|San Juan|2|900||330
+@ Jamaica|North America
+Reggae Marathon|Negril|12|1300||330
+@ Bermuda|North America
+Bermuda Marathon Weekend|Hamilton|1|900||320
+@ Cayman Islands|North America
+Cayman Islands Marathon|George Town|12|500||320
+@ Bahamas|North America
+Bahamas Marathon|Nassau|1|400||330
+@ Barbados|North America
+Run Barbados Marathon|Bridgetown|12|900||320
+@ Guatemala|North America
+Guatemala City Marathon|Guatemala City|5|1000||330

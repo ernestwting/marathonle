@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marathonle — Guess the Marathon</title>
+<meta name="description" content="A daily game: guess the marathon from the shape of its course.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1216'/%3E%3Cpath d='M10 44c8-22 14 2 22-14s14 4 22-12' fill='none' stroke='%23fc4c02' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span><h1>MARATHON<em>LE</em></h1></div>
+  <nav>
+    <button id="btn-help" aria-label="How to play" title="How to play">?</button>
+    <button id="btn-stats" aria-label="Stats" title="Stats">▥</button>
+    <button id="btn-settings" aria-label="Settings" title="Settings">⚙</button>
+  </nav>
+</header>
+
+<main>
+  <div class="modebar">
+    <div class="seg" role="tablist">
+      <button id="mode-daily" class="on">Daily</button>
+      <button id="mode-practice">Practice</button>
+    </div>
+    <div id="game-no" class="muted"></div>
+  </div>
+
+  <section class="mapcard">
+    <div id="map" aria-label="Marathon course map"></div>
+    <div class="maplegend"><span><i class="dot start"></i>Start</span><span><i class="dot fin"></i>Finish</span></div>
+    <div id="mapnote" class="mapnote"></div>
+  </section>
+
+  <section class="clues" id="clues"></section>
+
+  <section class="guessbar" id="guessbar">
+    <div class="inputwrap">
+      <input id="guess" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+             placeholder="Search 700+ marathons by name, city or country…" aria-label="Guess a marathon">
+      <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+    </div>
+    <button id="btn-guess" class="primary" disabled>Guess</button>
+    <div class="counter"><span id="guess-count">0</span>/6</div>
+  </section>
+
+  <section id="result" class="result" hidden></section>
+
+  <section class="legend">
+    <div class="head">
+      <span>Marathon</span><span>Distance</span><span>Month</span><span>Field</span><span>Avg time</span><span>Region</span><span>Tier</span>
+    </div>
+    <div id="guesses"></div>
+    <p class="muted fine" id="legend-hint">Make a guess to see how close you are. Each tile tells you which way to go.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Courses come from OpenStreetMap route data where it exists; otherwise they're marathon-length routes snapped to real roads near the city (marked on reveal). Field sizes, dates and average times are approximate.</p>
+  <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · basemap tiles © Esri</p>
+</footer>
+
+<dialog id="dlg-help">
+  <h2>How to play</h2>
+  <p>A marathon course is drawn on the map — <b>no labels, no streets, no basemap</b>. Work out which race it is in <b>6 guesses</b>.</p>
+  <p>After every guess you get clues about how the real answer compares:</p>
+  <ul class="how">
+    <li><b>Distance + arrow</b> — how far away the answer is, and which direction to look.</li>
+    <li><b>Month</b> — is the real race earlier ▲ or later ▼ in the year?</li>
+    <li><b>Field</b> — does the real race have more ▲ or fewer ▼ finishers?</li>
+    <li><b>Avg time</b> — is the typical finisher slower ▲ or faster ▼?</li>
+    <li><b>Region / Tier</b> — country &amp; continent match, and whether it's a World Marathon Major or an Abbott age-group qualifier.</li>
+  </ul>
+  <p>Extra map clues unlock as you miss: <b>2</b> continent · <b>3</b> faint basemap · <b>4</b> country · <b>5</b> first letter of the city.</p>
+  <p class="colors"><i class="sw g"></i>spot on <i class="sw y"></i>close <i class="sw n"></i>off</p>
+  <form method="dialog"><button class="primary">Let's run</button></form>
+</dialog>
+
+<dialog id="dlg-stats"><h2>Your stats</h2><div id="stats-body"></div><form method="dialog"><button class="primary">Close</button></form></dialog>
+
+<dialog id="dlg-settings">
+  <h2>Settings</h2>
+  <label class="row"><span>Units</span>
+    <select id="set-units"><option value="km">Kilometres</option><option value="mi">Miles</option></select></label>
+  <label class="row"><span>Colour-blind palette</span><input type="checkbox" id="set-cb"></label>
+  <label class="row"><span>Reset all stats</span><button type="button" id="btn-reset" class="ghost">Reset</button></label>
+  <form method="dialog"><button class="primary">Done</button></form>
+</dialog>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
